@@ -15,4 +15,4 @@ android.gradle_dependencies =
 android.manifest.extra_android = <uses-feature android:name="android.hardware.wifi" android:required="true" />
 [buildozer]
 log_level = 2
-warn_on_root = 1
+warn_on_root = 0
