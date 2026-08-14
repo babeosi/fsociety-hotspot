@@ -1,0 +1,64 @@
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/obj/local/armeabi-v7a/objs-debug/SDL2/src/video/SDL_vulkan_utils.o: \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/SDL_vulkan_utils.c \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/../SDL_internal.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/../dynapi/SDL_dynapi.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_config.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_platform.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/begin_code.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/close_code.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_config_android.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_assert.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_stdinc.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_log.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/SDL_vulkan_internal.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/vulkan.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/vk_platform.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/vulkan_core.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/../vk_video/vulkan_video_codec_h264std.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/../vk_video/vulkan_video_codecs_common.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/../vk_video/vulkan_video_codec_h264std_encode.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/../vk_video/vulkan_video_codec_h265std.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/../vk_video/vulkan_video_codec_h265std_encode.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/../vk_video/vulkan_video_codec_h264std_decode.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/../vk_video/vulkan_video_codec_h265std_decode.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/vulkan_android.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_vulkan.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_video.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_pixels.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_endian.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_rect.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_error.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_rwops.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_surface.h \
+  /home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_blendmode.h
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/../SDL_internal.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/../dynapi/SDL_dynapi.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_config.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_platform.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/begin_code.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/close_code.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_config_android.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_assert.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_stdinc.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_log.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/SDL_vulkan_internal.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/vulkan.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/vk_platform.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/vulkan_core.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/../vk_video/vulkan_video_codec_h264std.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/../vk_video/vulkan_video_codecs_common.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/../vk_video/vulkan_video_codec_h264std_encode.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/../vk_video/vulkan_video_codec_h265std.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/../vk_video/vulkan_video_codec_h265std_encode.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/../vk_video/vulkan_video_codec_h264std_decode.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/../vk_video/vulkan_video_codec_h265std_decode.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/src/video/./khronos/vulkan/vulkan_android.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_vulkan.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_video.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_pixels.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_endian.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_rect.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_error.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_rwops.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_surface.h:
+/home/babedjo/fakehotspot/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/include/SDL_blendmode.h:
